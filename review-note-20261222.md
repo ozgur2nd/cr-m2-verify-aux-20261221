@@ -2,6 +2,6 @@
 
 First label: ready.
 
-Second label: pending.
+Second label: ready.
 
 This file is a documentation example.
