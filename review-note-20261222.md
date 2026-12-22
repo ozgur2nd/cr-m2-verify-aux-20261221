@@ -1,6 +1,6 @@
 # Sample review note
 
-First label: pending.
+First label: ready.
 
 Second label: pending.
 
