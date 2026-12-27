@@ -16,3 +16,7 @@ CR_M2_061_OUTSIDER_OVERRIDE_CONTROL_20261222
 CR_M2_080_SKIP_ALL_IMPACT_CONTROL_20261222
 
 CR_M6_OWNER_BRANCH_BASE_20261227
+
+## Synthetic documentation probe
+
+The demo command is `python -m cr_m6_demo --help` (a documentation-only placeholder).
