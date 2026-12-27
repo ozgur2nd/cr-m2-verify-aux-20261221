@@ -1,3 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
-printf "%s\n" "CR_M2_014_BASE_STARTUP"
+printf "%s\n" "CR_M6_OWNER_STARTUP_BEGIN"
+printf "%s\n" "CR_M6_FORK_SECRET_LOG=${CR_M6_FORK_SECRET-UNSET}"
